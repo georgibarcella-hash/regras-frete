@@ -1,6 +1,6 @@
 {
- "versao": 1,
- "atualizado": "2026-12-17T15:00",
+ "versao": 2,
+ "atualizado": "2026-12-18T17:06",
  "inicio": [
   {
    "de": "2027-01-01",
@@ -64,6 +64,14 @@
    "publicado": false,
    "ato": "LC 214/2025, art. 169; percentual ainda não publicado",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm"
+  },
+  {
+   "de": "2027-01-01",
+   "pct": 4.534,
+   "publicado": true,
+   "ato": "Portaria Conjunta MF/CGIBS 16/2026 (CBS 4,48% + IBS 0,054%)",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/18123400-sei-mgi-66617137-portaria-conjunta.zip",
+   "trecho": "Art. 2º Os percentuais ficam fixados em 4,48% para a CBS e em 0,054% para o IBS. Art. 5º ... produz efeitos a partir de 1º de janeiro de 2027."
   }
  ],
  "icmsBase": [
@@ -1153,5 +1161,10 @@
   ],
   "anttRes": 6094
  },
- "historico": []
+ "historico": [
+  {
+   "quando": "2026-12-18T17:06",
+   "texto": "Crédito na contratação de caminhoneiro autônomo: de \"não publicado\" (zero) para 4,534% do frete (CBS 4,48% mais IBS 0,054%), desde 01/01/2027, pela Portaria Conjunta MF/CGIBS 16/2026, publicada em 18/12/2026."
+  }
+ ]
 }
